@@ -1,0 +1,38 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Date: Tue, 29 Dec 2026 10:30:30 +0000
+Label: TC APT
+Origin: Theegget Creations
+MD5Sum:
+ fea55ecb1a3d022547f58b8e1668dae1              659 Packages
+ 44f922f50998498a846d4d7d4f06dd2f              448 Packages.gz
+ 903ab55dd2df22f47a97d95fc442b6da               79 Release
+SHA1:
+ dc1d2ea8e9e6c98d30239dfe2dc8ff96dde39d3f              659 Packages
+ 1109a668f10f4d579a956cbacc00674d95b3fb3e              448 Packages.gz
+ 6ef1759fad1bd18d06b71df594264f345b680236               79 Release
+SHA256:
+ 8bc20b662a33fac1359b13ac1906e799a6f60d473080ca3ffa20dcb1c4c3bfd1              659 Packages
+ f0bae9c3f99ec4cfe36571f8a133c73bbc736806be9331d3db7012c659dba4e4              448 Packages.gz
+ d2dbb8e9b9eeff4b09044cdd897d1d10ba6f4c54c61c21536752b0bca699c6b2               79 Release
+SHA512:
+ 54a61c4ae0770a3baf221ef967c77b1d42ab49308f9e8d872cbf07438621c57667f77cc0fab6d74d0dd4f7471be20415c70fb717c8155e64ded83ee3c2884e34              659 Packages
+ 05711eb8168e0e82668733928d5f9516a3d9f7e631ba64b2d9f501a88f6b1d69c481530c1283fa8a466981dd5fce1f8512a729c709cd0046b9dbb4ade3f9963e              448 Packages.gz
+ 0536410e9b99756c229e199427d92c19beee7639a10fff6d14a5ceb4c38018e86f5244dfb3d73e96042a65871fb811092a8e531c0ccb4e92a0135e16be6d3e8d               79 Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEmgEqsq0JpdBUT4UE6IdvofYlUQYFAmszi8YACgkQ6IdvofYl
+UQZbtxAAmt8wTq/Frlx9Q/si4xKwdGGandnqnShkhCv8aHc8QRFOgsGD59DMepe7
+pOMB0Adz/lqg3mMKh2wWP1u8ijw0pDueRjwZayV+XvALnN7uFKP4EqjCfIV90KqQ
+yTuzlWc+5JR+Wdfwsl2dM0+SJJKErZouAvGbQ26hPNq1y9UswUW2uvD6pbNpOoHV
+LiFpVA4kJ8AqaCeu2dcBIx4npFeeOYHElJfkHGejJVnQhfGdMRP7fy5fT7oo1YGf
+gceGwhdlnKtNgPjtyb3iotlWSVSkDkhfSLDtqEw5kZQkxGy7dnDo7RfIQmln+qox
+R9Oawrki3Qafl1FNyIVCdGsItnYtJSIIRMyBOH4nwkey9QopiVQDmZK4uWPHSD9Z
+IcyzM4AcItDUTqdrwtbTTaqmigGMYbepZwhdSom9A8qfM7nMsaWlcUwJ8Blm+/SI
+6IjruqQvTmGrE/eJjqWAtQiab6BeMX4pwAFzUDkwxv9wvsvloPIEWhFlr7Ad7FMv
+lLJnQKMsB8CcDZRZRQcFG88F/amJOVkt9ensct5K4AveuRAkcTKcc/x8EUBAFy8y
+yEauaIjQa7ly5GLZZxEQqF2pkvQG4zytstcJhcgN/qU+aQx+kzGy33+zrIBUBh8T
+V9yu5aolMzrUglVxFuaoYJW6oiH/d1n+V4dJUPAGzDLdpeLQCg0=
+=X9g3
+-----END PGP SIGNATURE-----

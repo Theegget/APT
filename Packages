@@ -1,0 +1,20 @@
+Package: tcd
+Version: 1.0.0
+Architecture: amd64
+Maintainer: Theegget Creations <support@theegget.com>
+Installed-Size: 290122
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Filename: ./TCD.deb
+Size: 90224468
+MD5sum: b7b1a2c9de137919f92f82f283681d0a
+SHA1: 17d0a3351301b6f04be73d5139059adaec97afd9
+SHA256: c927f4fbb30e8470b3dfe829bbd0201c5bdf34f1a324573b396237ff6bb3d66e
+Section: default
+Priority: optional
+Homepage: https://creations.theegget.com/download
+Description:
+  Theegget Creations Desktop
+License: unknown
+Vendor: Theegget Creations <support@theegget.com>
+
